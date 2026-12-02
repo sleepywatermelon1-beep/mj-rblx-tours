@@ -1,0 +1,8 @@
+# Only the website itself goes on GitHub. Notes, build scripts and the
+# claude.ai copy stay local.
+*
+!.gitignore
+!index.html
+!scrollcraft.css
+!assets/
+!assets/*.webp
